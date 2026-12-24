@@ -1,41 +1,41 @@
-# Portfolio — José Raúl Gil Jiménez
+# Portfolio de José Raúl Gil Jiménez
 
-Portfolio profesional centrado en desarrollo de software, soporte técnico N1, experiencia con sistemas en producción y proyectos propios como PERA ERP.
+Código de [raulgil.dev](https://raulgil.dev), mi web personal: quién soy, mi experiencia, mis proyectos y cómo contactarme. Es una página estática que funciona también sin JavaScript.
 
 ## Tecnologías
 
-- Astro (sitio estático)
-- TypeScript y CSS
-- Canvas API para la topología interactiva
-- Cloudflare Pages
+- [Astro](https://astro.build) y TypeScript
+- CSS propio, sin librerías de componentes
+- Cloudflare Pages para el alojamiento
 
-## Desarrollo local
+## Arrancar en local
 
-Requiere Node 22.23.4 o superior.
+Necesitas Node 22.23.4 o superior. La versión recomendada está en `.node-version`.
 
 ```bash
 npm install
 npm run dev
 ```
 
-- `npm run check`: comprueba los tipos.
-- `npm run build`: genera el sitio en `dist/`.
-- `npm run preview`: sirve la compilación en local.
+La web se abre en `http://localhost:4321`.
 
-El contenido de experiencia, formación, proyectos y stack está en `src/data/`.
+| Comando | Qué hace |
+| --- | --- |
+| `npm run check` | Comprueba los tipos |
+| `npm run lint` | Revisa el código TypeScript con ESLint |
+| `npm run build` | Genera la web en `dist/` |
+| `npm run preview` | Sirve en local la web ya generada |
 
-## Cloudflare Pages
+La experiencia, la formación, los proyectos y las tecnologías se editan en `src/data/`.
+
+## Despliegue
+
+Cloudflare Pages publica la web con cada push a `main`. Las demás ramas generan una vista previa.
 
 - Comando de compilación: `npm run build`
 - Carpeta de salida: `dist`
-- Versión de Node: la fija `.node-version`
-
-## Versión anterior
-
-`app/` (Next.js con Vinext) y el `index.html` de la raíz se conservan durante la migración. No forman parte de la compilación de Astro.
+- Versión de Node: la de `.node-version`
 
 ## Contacto
 
-- GitHub: [raulgil2807](https://github.com/raulgil2807)
-- LinkedIn: [José Raúl Gil Jiménez](https://www.linkedin.com/in/jos%C3%A9-ra%C3%BAl-gil-jim%C3%A9nez-068019123/)
-- Email: [raulgil98@gmail.com](mailto:raulgil98@gmail.com)
+[raulgil98@gmail.com](mailto:raulgil98@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jos%C3%A9-ra%C3%BAl-gil-jim%C3%A9nez-068019123/) · [GitHub](https://github.com/raulgil2807)
