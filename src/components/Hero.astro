@@ -1,0 +1,34 @@
+---
+import { site } from '../data/site';
+---
+
+<section class="hero" id="inicio">
+  <div class="hero-copy">
+    <p class="eyebrow">Desarrollo de software · Soporte N1 · Granada</p>
+    <h1>José Raúl <span>Gil Jiménez</span></h1>
+    <p class="hero-statement">Ingeniería que responde. Software que avanza.</p>
+    <p class="hero-summary">Doy soporte y desarrollo sobre un ERP en producción que usan empresas cada día, y me ocupo de los equipos, impresoras y servidores donde funciona. Del aviso del cliente a la solución.</p>
+    <div class="hero-actions">
+      <a class="button primary" href={`mailto:${site.email}`}>Hablemos <span class="arrow">↗</span></a>
+      <a class="button" href={site.cv} download>Descargar CV <span class="arrow">↓</span></a>
+    </div>
+    <div class="hero-social" role="group" aria-label="Perfiles profesionales">
+      <a href={site.github} target="_blank" rel="noreferrer">GitHub ↗</a>
+      <a href={site.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a>
+    </div>
+  </div>
+
+  <div class="artifact-wrap" role="group" aria-label="Topología técnica interactiva que reacciona al movimiento y al scroll">
+    <canvas id="artifact" aria-hidden="true"></canvas>
+    <div class="artifact-label one">Incidencia / Respuesta</div>
+    <div class="artifact-label two">Código / Producción</div>
+    <div class="artifact-foot">Topología técnica 01<br />mueve el cursor · haz scroll</div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true">Scroll</div>
+</section>
+
+<script>
+  import { initArtifact } from '../scripts/artifact';
+
+  initArtifact();
+</script>

@@ -4,27 +4,35 @@ Portfolio profesional centrado en desarrollo de software, soporte técnico N1, e
 
 ## Tecnologías
 
-- Next.js / React con Vinext
+- Astro (sitio estático)
 - TypeScript y CSS
 - Canvas API para la topología interactiva
-- Cloudflare Workers y Assets
+- Cloudflare Pages
 
 ## Desarrollo local
+
+Requiere Node 22.23.4 o superior.
 
 ```bash
 npm install
 npm run dev
 ```
 
-La aplicación completa se sirve con el entorno de desarrollo. También se incluye un `index.html` autónomo que puede abrirse o servirse directamente sin dependencias.
+- `npm run check`: comprueba los tipos.
+- `npm run build`: genera el sitio en `dist/`.
+- `npm run preview`: sirve la compilación en local.
 
-## Compilación
+El contenido de experiencia, formación, proyectos y stack está en `src/data/`.
 
-```bash
-npm run build
-```
+## Cloudflare Pages
 
-La compilación genera el Worker y los recursos estáticos en `dist/`.
+- Comando de compilación: `npm run build`
+- Carpeta de salida: `dist`
+- Versión de Node: la fija `.node-version`
+
+## Versión anterior
+
+`app/` (Next.js con Vinext) y el `index.html` de la raíz se conservan durante la migración. No forman parte de la compilación de Astro.
 
 ## Contacto
 

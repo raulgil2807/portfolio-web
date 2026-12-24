@@ -1,0 +1,34 @@
+[
+  {
+    "id": "software-gestion",
+    "order": 1,
+    "period": "09.2025 — Actualidad",
+    "role": "Desarrollador y técnico de soporte",
+    "company": "Empresa de software de gestión · España",
+    "description": "Soporte a clientes y desarrollo sobre un ERP sectorial en producción (Visual FoxPro y SQL): pedidos, albaranes, facturación, rectificativas, cartera e informes. Soporte técnico en sus instalaciones: instalación y configuración de impresoras, servidores y puestos de trabajo. Reproduzco cada incidencia, corrijo la causa con cambios mínimos y comprobados, y redacto guías para clientes e informes técnicos para el equipo."
+  },
+  {
+    "id": "madoc",
+    "order": 2,
+    "period": "03.2025 — 06.2025",
+    "role": "Desarrollador full-stack (prácticas)",
+    "company": "MADOC · Ejército de Tierra · Granada",
+    "description": "Funcionalidades full-stack para aplicaciones internas con C#, .NET 7, TypeScript, HTML y CSS. Migración de datos e integración de sistemas, comprobando la consistencia de la información transferida."
+  },
+  {
+    "id": "abonos-bolivar",
+    "order": 3,
+    "period": "10.2018 — 01.2025",
+    "role": "Atención al cliente y operaciones",
+    "company": "Abonos Bolívar · Armilla",
+    "description": "Atención directa a clientes, resolución de consultas y control de inventario y reposición. Seis años tratando con clientes que necesitan una respuesta clara y rápida, compaginados con mi formación en desarrollo."
+  },
+  {
+    "id": "horizontes-informatica",
+    "order": 4,
+    "period": "03.2018 — 06.2018",
+    "role": "Técnico de sistemas y redes",
+    "company": "Horizontes Informática S.L. · Granada",
+    "description": "Instalación y configuración de sistemas operativos, equipos y redes; diagnóstico, reparación y mantenimiento preventivo."
+  }
+]

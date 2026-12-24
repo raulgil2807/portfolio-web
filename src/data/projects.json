@@ -1,0 +1,30 @@
+[
+  {
+    "id": "pera-erp",
+    "order": 1,
+    "title": "PERA ERP",
+    "featured": true,
+    "description": "ERP horizontal multiempresa para pymes, desarrollado con un compañero de clase. API Gateway con JWT y control de licencias, y servicios por dominio (identidad, maestros, ventas, finanzas, operaciones, actividad), cada uno con su propia base PostgreSQL. Incluye cartera de recibos y remesas, almacén, comisiones y Veri*Factu.",
+    "tags": ["Java 21", "Spring Boot", "React + TS", "PostgreSQL 17", "Flyway", "JUnit · Vitest"],
+    "links": [{ "label": "Ver repositorio", "href": "https://github.com/CODIGOAFRX/PERA" }]
+  },
+  {
+    "id": "hucha-del-viaje",
+    "order": 2,
+    "title": "Hucha del viaje",
+    "description": "Hucha compartida para un viaje: cada persona registra sus aportaciones, que permanecen privadas hasta que se rompe la hucha. Autenticación, políticas RLS, triggers y actualizaciones en tiempo real.",
+    "tags": ["Astro", "Supabase", "PostgreSQL", "Realtime"],
+    "links": [
+      { "label": "Ver demo", "href": "https://huchaviaje.vercel.app" },
+      { "label": "Código", "href": "https://github.com/raulgil2807/hucha_viaje" }
+    ]
+  },
+  {
+    "id": "guff",
+    "order": 3,
+    "title": "Guff",
+    "description": "Red social móvil para mascotas, desarrollada en equipo: perfiles, publicaciones y navegación coherente en Android e iOS.",
+    "tags": ["React Native", "Expo", "TypeScript", "Git"],
+    "links": [{ "label": "Ver repositorio", "href": "https://github.com/Poempollo/Guff" }]
+  }
+]

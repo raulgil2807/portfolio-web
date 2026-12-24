@@ -1,0 +1,18 @@
+[
+  {
+    "id": "erp-sectorial",
+    "order": 1,
+    "status": "En producción",
+    "title": "ERP sectorial",
+    "description": "Incidencias de clientes de principio a fin: reproducir con sus datos, localizar la causa en el código, corregir sin romper lo que funciona y documentar el cambio. Facturación, rectificativas, cartera, informes y etiquetas.",
+    "tags": ["Visual FoxPro", "SQL", "Soporte", "Depuración"]
+  },
+  {
+    "id": "pera-erp",
+    "order": 2,
+    "status": "En desarrollo",
+    "title": "PERA ERP",
+    "description": "Proyecto propio con un compañero de clase: ERP multiempresa para pymes con compras e inventario, cartera, reclamaciones y agenda, comisiones de comerciales y remisión de facturas a la AEAT (Veri*Factu).",
+    "tags": ["Java 21", "Spring Boot", "React", "PostgreSQL"]
+  }
+]

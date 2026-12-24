@@ -1,0 +1,22 @@
+---
+import { site } from '../data/site';
+---
+
+<section class="section contact" id="contacto">
+  <div>
+    <div class="contact-top reveal">
+      <span class="section-index">07 / Contacto</span>
+      <span class="availability"><span class="status-dot"></span>Disponible para nuevos retos</span>
+    </div>
+    <h2 class="reveal">Construyamos <em>lo próximo.</em></h2>
+    <a class="contact-mail reveal" href={`mailto:${site.email}`}>{site.email} ↗</a>
+  </div>
+  <footer class="footer">
+    <span>José Raúl Gil Jiménez · Granada</span>
+    <div class="footer-links">
+      <a href={site.github} target="_blank" rel="noreferrer">GitHub</a>
+      <a href={site.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>
+      <a href="#inicio">Volver arriba ↑</a>
+    </div>
+  </footer>
+</section>

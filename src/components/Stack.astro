@@ -1,0 +1,25 @@
+---
+import { getCollection } from 'astro:content';
+import { byOrder } from '../data/site';
+import SectionHead from './SectionHead.astro';
+
+const stack = (await getCollection('stack')).sort(byOrder);
+---
+
+<section class="section" id="stack">
+  <SectionHead
+    index="06 / Tecnología"
+    title="Herramientas al servicio del resultado."
+    lead="Un stack amplio para moverme de la incidencia a la implementación sin perder de vista la calidad."
+  />
+  <div class="stack-grid reveal">
+    {
+      stack.map(({ data }) => (
+        <article class="stack-card">
+          <h3>{`${String(data.order).padStart(2, '0')} / ${data.title}`}</h3>
+          <p>{data.items.join(' · ')}</p>
+        </article>
+      ))
+    }
+  </div>
+</section>

@@ -1,0 +1,16 @@
+[
+  {
+    "id": "dam",
+    "order": 1,
+    "period": "2023 — 2025",
+    "title": "Desarrollo de Aplicaciones Multiplataforma",
+    "place": "Técnico Superior · MEDAC Nevada, Granada"
+  },
+  {
+    "id": "smr",
+    "order": 2,
+    "period": "2016 — 2018",
+    "title": "Sistemas Microinformáticos y Redes",
+    "place": "Técnico · I.E.S. Hermenegildo Lanz, Granada"
+  }
+]

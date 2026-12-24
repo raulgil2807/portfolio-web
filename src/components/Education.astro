@@ -1,0 +1,22 @@
+---
+import { getCollection } from 'astro:content';
+import { byOrder } from '../data/site';
+import SectionHead from './SectionHead.astro';
+
+const education = (await getCollection('education')).sort(byOrder);
+---
+
+<section class="section" id="formacion">
+  <SectionHead index="03 / Formación" title="Base técnica. Mentalidad práctica." />
+  <div class="education-grid reveal">
+    {
+      education.map(({ data }) => (
+        <article class="education-card">
+          <span class="year">{data.period}</span>
+          <h3>{data.title}</h3>
+          <p>{data.place}</p>
+        </article>
+      ))
+    }
+  </div>
+</section>

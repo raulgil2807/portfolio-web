@@ -1,0 +1,38 @@
+[
+  {
+    "id": "backend",
+    "order": 1,
+    "title": "Backend",
+    "items": ["Java 21", "Spring Boot", "Spring Security", "C#", ".NET 7", "Python", "REST", "OpenAPI", "Maven"]
+  },
+  {
+    "id": "frontend",
+    "order": 2,
+    "title": "Frontend",
+    "items": ["React", "TypeScript", "Vite", "Angular", "Astro", "React Native", "HTML", "CSS"]
+  },
+  {
+    "id": "datos",
+    "order": 3,
+    "title": "Datos",
+    "items": ["PostgreSQL", "MySQL", "Supabase", "Flyway", "Modelado relacional", "SQL"]
+  },
+  {
+    "id": "sistemas-soporte",
+    "order": 4,
+    "title": "Sistemas & soporte",
+    "items": ["Impresoras", "Servidores", "Redes", "Puestos de trabajo", "Acceso remoto", "Incidencias"]
+  },
+  {
+    "id": "calidad-entrega",
+    "order": 5,
+    "title": "Calidad & entrega",
+    "items": ["JUnit", "Vitest", "Docker Compose", "Git", "GitHub", "Cloudflare", "Vercel"]
+  },
+  {
+    "id": "erp",
+    "order": 6,
+    "title": "ERP",
+    "items": ["Visual FoxPro", "Facturación", "Rectificativas", "Cartera", "Informes", "Veri*Factu"]
+  }
+]

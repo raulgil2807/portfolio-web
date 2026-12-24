@@ -1,0 +1,60 @@
+import { defineCollection } from 'astro:content';
+import { file } from 'astro/loaders';
+import { z } from 'astro/zod';
+
+const order = z.number().int().positive();
+
+const experience = defineCollection({
+  loader: file('src/data/experience.json'),
+  schema: z.object({
+    order,
+    period: z.string(),
+    role: z.string(),
+    company: z.string(),
+    description: z.string(),
+  }),
+});
+
+const education = defineCollection({
+  loader: file('src/data/education.json'),
+  schema: z.object({
+    order,
+    period: z.string(),
+    title: z.string(),
+    place: z.string(),
+  }),
+});
+
+const currentWork = defineCollection({
+  loader: file('src/data/current-work.json'),
+  schema: z.object({
+    order,
+    status: z.string(),
+    title: z.string(),
+    description: z.string(),
+    tags: z.array(z.string()),
+  }),
+});
+
+const projects = defineCollection({
+  loader: file('src/data/projects.json'),
+  schema: z.object({
+    order,
+    title: z.string(),
+    featured: z.boolean().default(false),
+    description: z.string(),
+    tags: z.array(z.string()),
+    links: z.array(z.object({ label: z.string(), href: z.url() })),
+  }),
+});
+
+const stack = defineCollection({
+  loader: file('src/data/stack.json'),
+  schema: z.object({
+    order,
+    title: z.string(),
+    items: z.array(z.string()),
+  }),
+});
+
+export const collections = { experience, education, currentWork, projects, stack };

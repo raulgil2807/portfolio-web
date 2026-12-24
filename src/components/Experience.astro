@@ -1,0 +1,29 @@
+---
+import { getCollection } from 'astro:content';
+import { byOrder } from '../data/site';
+import SectionHead from './SectionHead.astro';
+
+const experience = (await getCollection('experience')).sort(byOrder);
+---
+
+<section class="section" id="experiencia">
+  <SectionHead
+    index="02 / Trayectoria"
+    title="Experiencia que suma."
+    lead="Desarrollo, soporte y operaciones: una trayectoria conectada por la resolución de problemas y el aprendizaje continuo."
+  />
+  <div class="timeline reveal">
+    {
+      experience.map(({ data }) => (
+        <article class="timeline-item">
+          <div class="timeline-date">{data.period}</div>
+          <div class="timeline-title">
+            <h3>{data.role}</h3>
+            <p>{data.company}</p>
+          </div>
+          <p class="timeline-copy">{data.description}</p>
+        </article>
+      ))
+    }
+  </div>
+</section>
