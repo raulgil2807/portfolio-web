@@ -49,6 +49,8 @@ const projects = defineCollection({
       intro: z.string().optional(),
       description: z.string(),
       services: z.array(z.string()).default([]),
+      screens: z.array(z.object({ src: image(), alt: z.string(), service: z.string().optional() })).default([]),
+      mobileScreen: z.object({ src: image(), alt: z.string() }).optional(),
       image: z.object({ src: image(), alt: z.string() }).optional(),
       tags: z.array(z.string()),
       links: z.array(z.object({ label: z.string(), href: z.url() })),

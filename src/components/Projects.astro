@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import { Picture } from 'astro:assets';
 import { byOrder } from '../data/site';
+import FeaturedProject from './FeaturedProject.astro';
 import ProjectLinks from './ProjectLinks.astro';
 
 const projects = (await getCollection('projects')).sort(byOrder);
@@ -12,38 +13,27 @@ const others = projects.filter(({ data }) => !data.featured);
 <section class="proyectos" id="proyectos" aria-labelledby="t-proyectos">
   <div class="ancho">
     <h2 id="t-proyectos">Software para mostrar. <span>Y usar.</span></h2>
+  </div>
 
-    {
-      featured.map(({ id, data }) => (
-        <article class="pera" id={id}>
-          <div>
-            <h3>{data.title}</h3>
-            {data.intro && <p class="entrada">{data.intro}</p>}
-            <p>{data.description}</p>
-            <p>{data.tags.join(', ')}</p>
-            <ProjectLinks title={data.title} links={data.links} />
-          </div>
-          <ul class="pila" aria-label="Servicios por dominio">
-            {data.services.map((service) => <li>{service}</li>)}
-          </ul>
-        </article>
-      ))
-    }
+  {featured.map(({ id, data }) => <FeaturedProject id={id} project={data} />)}
 
+  <div class="ancho">
     <div class="pareja">
       {
         others.map(({ data }) =>
           data.image ? (
             <article class="hucha">
-              <Picture
-                class="foto"
-                src={data.image.src}
-                alt={data.image.alt}
-                formats={['avif', 'webp']}
-                widths={[400, 640, 960, 1280]}
-                sizes="(max-width: 900px) calc(100vw - 5.75rem), 38rem"
-                loading="lazy"
-              />
+              <div class="foto-marco">
+                <Picture
+                  class="foto"
+                  src={data.image.src}
+                  alt={data.image.alt}
+                  formats={['avif', 'webp']}
+                  widths={[400, 640, 960, 1280]}
+                  sizes="(max-width: 900px) calc(100vw - 5.75rem), 38rem"
+                  loading="lazy"
+                />
+              </div>
               <h3>{data.title}</h3>
               <p>{data.description}</p>
               <p>{data.tags.join(', ')}</p>

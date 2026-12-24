@@ -7,6 +7,13 @@
     "intro": "ERP horizontal multiempresa para pymes, desarrollado con un compañero de clase.",
     "description": "API Gateway con JWT y control de licencias, y servicios por dominio, cada uno con su propia base PostgreSQL. Incluye cartera de recibos y remesas, almacén, comisiones y Veri*Factu.",
     "services": ["Identidad", "Maestros", "Ventas", "Finanzas", "Operaciones", "Actividad"],
+    "screens": [
+      { "src": "../assets/pera/inicio.webp", "alt": "Inicio de PERA ERP, con la facturación del mes y la agenda del día" },
+      { "src": "../assets/pera/ventas.webp", "alt": "Ventas en PERA ERP: presupuestos, albaranes y facturas", "service": "Ventas" },
+      { "src": "../assets/pera/finanzas.webp", "alt": "Cartera y caja en PERA ERP: recibos pendientes de cobro", "service": "Finanzas" },
+      { "src": "../assets/pera/operaciones.webp", "alt": "Almacén en PERA ERP: existencias por ubicación", "service": "Operaciones" }
+    ],
+    "mobileScreen": { "src": "../assets/pera/movil.webp", "alt": "Almacén de PERA ERP en el móvil, para añadir o retirar producto" },
     "tags": ["Java 21", "Spring Boot", "React + TS", "PostgreSQL 17", "Flyway", "JUnit", "Vitest"],
     "links": [{ "label": "Ver repositorio", "href": "https://github.com/CODIGOAFRX/PERA" }]
   },

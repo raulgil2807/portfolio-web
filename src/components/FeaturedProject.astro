@@ -1,0 +1,68 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { Picture } from 'astro:assets';
+import ProjectLinks from './ProjectLinks.astro';
+
+interface Props {
+  id: string;
+  project: CollectionEntry<'projects'>['data'];
+}
+
+const { id, project } = Astro.props;
+---
+
+{/* Without animations this is a normal block; with them, .pera-escena stays fixed while scrolling. */}
+<article class="pera" id={id}>
+  <div class="ancho pera-escena">
+    <div class="pera-texto">
+      <h3>{project.title}</h3>
+      {project.intro && <p class="entrada">{project.intro}</p>}
+      <p>{project.description}</p>
+      <p>{project.tags.join(', ')}</p>
+      <ProjectLinks title={project.title} links={project.links} />
+    </div>
+    <div class="pera-recorrido">
+      <div class="pera-visual">
+        <div class="visor">
+          <div class="ventana">
+            <div class="pantallas">
+              {
+                project.screens.map(({ src, alt, service }) => (
+                  <Picture
+                    src={src}
+                    alt={alt}
+                    data-servicio={service}
+                    formats={['avif', 'webp']}
+                    fallbackFormat="webp"
+                    widths={[640, 960, 1280, 1920]}
+                    sizes="(max-width: 900px) 150vw, 50rem"
+                    loading="lazy"
+                  />
+                ))
+              }
+            </div>
+            {
+              project.mobileScreen && (
+                <div class="movil">
+                  <Picture
+                    src={project.mobileScreen.src}
+                    alt={project.mobileScreen.alt}
+                    formats={['avif', 'webp']}
+                    fallbackFormat="webp"
+                    widths={[240, 480]}
+                    sizes="(max-width: 900px) 30vw, 11rem"
+                    loading="lazy"
+                  />
+                </div>
+              )
+            }
+            <p class="datos">Datos de ejemplo</p>
+          </div>
+        </div>
+        <ul class="pila" aria-label="Servicios por dominio">
+          {project.services.map((service) => <li>{service}</li>)}
+        </ul>
+      </div>
+    </div>
+  </div>
+</article>

@@ -16,6 +16,17 @@ import Stack from '../components/Stack.astro';
   title="José Raúl Gil Jiménez — Desarrollador y técnico de soporte"
   description="Portfolio de José Raúl Gil Jiménez, desarrollador de software en Granada: soporte y desarrollo de ERP en producción, soporte técnico de sistemas, Java 21, Spring Boot, React y PostgreSQL."
 >
+  {/* Before the first paint: reserves the height of the animated scene, so nothing jumps later. */}
+  <script is:inline slot="head">
+    (() => {
+      let choice = null;
+      try {
+        choice = localStorage.getItem('animaciones');
+      } catch {}
+      const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (choice ? choice === 'si' : !calm) document.documentElement.classList.add('con-animaciones');
+    })();
+  </script>
   <a class="salto" href="#contenido">Saltar al contenido</a>
   <div class="progress" aria-hidden="true"></div>
   <Header />

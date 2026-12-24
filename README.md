@@ -6,6 +6,7 @@ Código de [raulgil.dev](https://raulgil.dev), mi web personal: quién soy, mi e
 
 - [Astro](https://astro.build) y TypeScript
 - CSS propio, sin librerías de componentes
+- [GSAP](https://gsap.com) para las animaciones de scroll. Se carga después de la portada y se puede desactivar desde el pie
 - Cloudflare Pages para el alojamiento
 
 ## Arrancar en local

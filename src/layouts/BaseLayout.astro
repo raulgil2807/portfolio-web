@@ -47,6 +47,7 @@ const ogImage = new URL('/og.png', Astro.site);
         </>
       )
     }
+    <slot name="head" />
   </head>
   <body>
     <slot />
