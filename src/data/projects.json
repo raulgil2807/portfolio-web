@@ -17,11 +17,11 @@
     "description": "Hucha compartida para un viaje: cada persona registra sus aportaciones, que permanecen privadas hasta que se rompe la hucha. Autenticación, políticas RLS, triggers y actualizaciones en tiempo real.",
     "image": {
       "src": "../assets/hucha-del-viaje.jpg",
-      "alt": "Pantalla de acceso de Hucha del viaje, con una ilustración de Málaga al atardecer"
+      "alt": "Demo de Hucha del viaje con la hucha cerrada: un cerdito sobre Málaga al atardecer y, al lado, el panel con el balance secreto y los botones Meter, Quitar y Romper hucha"
     },
     "tags": ["Astro", "Supabase", "PostgreSQL", "Realtime"],
     "links": [
-      { "label": "Ver demo", "href": "https://huchaviaje.vercel.app" },
+      { "label": "Ver demo", "href": "https://huchaviaje.vercel.app/?demo" },
       { "label": "Código", "href": "https://github.com/raulgil2807/hucha_viaje" }
     ]
   },
