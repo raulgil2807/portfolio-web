@@ -2,27 +2,29 @@
 import { getCollection } from 'astro:content';
 import { byOrder } from '../data/site';
 import SectionHead from './SectionHead.astro';
-import TagRow from './TagRow.astro';
 
 const currentWork = (await getCollection('currentWork')).sort(byOrder);
 ---
 
-<section class="section production" id="produccion">
-  <SectionHead
-    index="04 / Ahora mismo"
-    title="Del problema al producto."
-    lead="En el trabajo, un ERP en producción y los sistemas donde se usa. Fuera de él, un ERP propio con un compañero de clase."
-  />
-  <div class="status-grid reveal">
-    {
-      currentWork.map(({ data }) => (
-        <article class="status-card">
-          <div class="status-line"><span class="status-dot" />{data.status}</div>
-          <h3>{data.title}</h3>
-          <p>{data.description}</p>
-          <TagRow tags={data.tags} />
-        </article>
-      ))
-    }
+<section class="seccion actual" id="produccion">
+  <div class="ancho">
+    <SectionHead
+      name="Ahora mismo"
+      title="Del problema al producto."
+      lead="En el trabajo, un ERP en producción y los sistemas donde se usa. Fuera de él, un ERP propio con un compañero de clase."
+    />
+    <div class="actual-pareja">
+      {
+        currentWork.map(({ data }) => (
+          <article class:list={{ 'en-uso': data.inProduction }}>
+            <p class="estado">{data.status}</p>
+            <h3>{data.title}</h3>
+            <p>{data.description}</p>
+            {data.tags.length > 0 && <p>{data.tags.join(', ')}</p>}
+            {data.project && <a class="ficha" href={`#${data.project.id}`}>Ver ficha en Proyectos</a>}
+          </article>
+        ))
+      }
+    </div>
   </div>
 </section>

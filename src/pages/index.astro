@@ -4,6 +4,7 @@ import Contact from '../components/Contact.astro';
 import CurrentWork from '../components/CurrentWork.astro';
 import Education from '../components/Education.astro';
 import Experience from '../components/Experience.astro';
+import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
 import Hero from '../components/Hero.astro';
 import Profile from '../components/Profile.astro';
@@ -12,26 +13,27 @@ import Stack from '../components/Stack.astro';
 ---
 
 <BaseLayout
-  title="José Raúl Gil — Desarrollo de software y soporte N1"
+  title="José Raúl Gil Jiménez — Desarrollador y técnico de soporte"
   description="Portfolio de José Raúl Gil Jiménez, desarrollador de software en Granada: soporte y desarrollo de ERP en producción, soporte técnico de sistemas, Java 21, Spring Boot, React y PostgreSQL."
 >
-  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
   <div class="progress" aria-hidden="true"></div>
   <Header />
   <main id="contenido">
     <Hero />
+    <Projects />
     <Profile />
     <Experience />
     <Education />
     <CurrentWork />
-    <Projects />
     <Stack />
     <Contact />
   </main>
+  <Footer />
 </BaseLayout>
 
 <script>
-  import { initPage } from '../scripts/page';
+  import { initProgress } from '../scripts/progress';
 
-  initPage();
+  initProgress();
 </script>

@@ -2,6 +2,7 @@
   {
     "id": "software-gestion",
     "order": 1,
+    "current": true,
     "period": "09.2025 — Actualidad",
     "role": "Desarrollador y técnico de soporte",
     "company": "Empresa de software de gestión · España",

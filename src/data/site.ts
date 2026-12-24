@@ -7,9 +7,9 @@ export const site = {
 } as const;
 
 export const navLinks = [
+  { label: 'Proyectos', href: '#proyectos' },
   { label: 'Perfil', href: '#perfil' },
   { label: 'Experiencia', href: '#experiencia' },
-  { label: 'Proyectos', href: '#proyectos' },
   { label: 'Contacto', href: '#contacto' },
 ] as const;
 

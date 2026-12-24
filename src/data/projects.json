@@ -4,8 +4,10 @@
     "order": 1,
     "title": "PERA ERP",
     "featured": true,
-    "description": "ERP horizontal multiempresa para pymes, desarrollado con un compañero de clase. API Gateway con JWT y control de licencias, y servicios por dominio (identidad, maestros, ventas, finanzas, operaciones, actividad), cada uno con su propia base PostgreSQL. Incluye cartera de recibos y remesas, almacén, comisiones y Veri*Factu.",
-    "tags": ["Java 21", "Spring Boot", "React + TS", "PostgreSQL 17", "Flyway", "JUnit · Vitest"],
+    "intro": "ERP horizontal multiempresa para pymes, desarrollado con un compañero de clase.",
+    "description": "API Gateway con JWT y control de licencias, y servicios por dominio, cada uno con su propia base PostgreSQL. Incluye cartera de recibos y remesas, almacén, comisiones y Veri*Factu.",
+    "services": ["Identidad", "Maestros", "Ventas", "Finanzas", "Operaciones", "Actividad"],
+    "tags": ["Java 21", "Spring Boot", "React + TS", "PostgreSQL 17", "Flyway", "JUnit", "Vitest"],
     "links": [{ "label": "Ver repositorio", "href": "https://github.com/CODIGOAFRX/PERA" }]
   },
   {
@@ -13,6 +15,10 @@
     "order": 2,
     "title": "Hucha del viaje",
     "description": "Hucha compartida para un viaje: cada persona registra sus aportaciones, que permanecen privadas hasta que se rompe la hucha. Autenticación, políticas RLS, triggers y actualizaciones en tiempo real.",
+    "image": {
+      "src": "../assets/hucha-del-viaje.jpg",
+      "alt": "Pantalla de acceso de Hucha del viaje, con una ilustración de Málaga al atardecer"
+    },
     "tags": ["Astro", "Supabase", "PostgreSQL", "Realtime"],
     "links": [
       { "label": "Ver demo", "href": "https://huchaviaje.vercel.app" },

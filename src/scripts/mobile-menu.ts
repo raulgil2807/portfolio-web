@@ -1,6 +1,6 @@
 /** Extras for the native <details> menu: close on link, Escape, or outside interaction. */
 export function initMobileMenu(): void {
-  const menu = document.querySelector<HTMLDetailsElement>('.nav-menu');
+  const menu = document.querySelector<HTMLDetailsElement>('.menu');
   if (!menu) return;
   const summary = menu.querySelector('summary');
 

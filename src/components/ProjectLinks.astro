@@ -1,0 +1,12 @@
+---
+interface Props {
+  title: string;
+  links: { label: string; href: string }[];
+}
+
+const { title, links } = Astro.props;
+---
+
+<div class="enlaces">
+  {links.map(({ label, href }) => <a href={href} target="_blank" rel="noreferrer" aria-label={`${label} de ${title}`}>{label}</a>)}
+</div>
