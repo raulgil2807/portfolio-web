@@ -89,7 +89,8 @@ h1 { font-size: clamp(3rem, 5.9vw, 5.6rem); font-weight: 800; font-stretch: 78%;
 .pera-texto { grid-area: texto; }
 .pera h3 { width: max-content; transform-origin: 0 0; }
 .pera .enlaces a { border-color: var(--papel); background: var(--papel); color: var(--tinta); }
-.pera .enlaces a:hover { background: var(--papel3); border-color: var(--papel3); }
+.pera .enlaces a + a { background: transparent; color: var(--papel); }
+.pera .enlaces a:hover { background: var(--papel3); border-color: var(--papel3); color: var(--tinta); }
 .pera :focus-visible { outline-color: var(--papel); }
 .visor { grid-area: visor; perspective: 1200px; }
 .ventana { position: relative; }

@@ -59,8 +59,8 @@ function printScreens(timeline: gsap.core.Timeline, start: number): () => void {
 function peraDesktop(): (() => void) | undefined {
   const scene = document.querySelector<HTMLElement>('.pera-escena');
   const title = scene?.querySelector<HTMLElement>('h3');
-  const link = scene?.querySelector<HTMLElement>('.enlaces a');
-  if (!scene || !title || !link) return;
+  const links = scene?.querySelector<HTMLElement>('.enlaces');
+  if (!scene || !title || !links) return;
 
   // Title position without its current transform, relative to the scene.
   const layout = () => {
@@ -125,16 +125,16 @@ function peraDesktop(): (() => void) | undefined {
   enter('.pera .pila li', 60, 0.8, 0.04);
   const clearLabels = printScreens(timeline, 1.35);
 
-  // With the keyboard, the link must not receive focus while it is still hidden.
-  const showLink = () => {
+  // With the keyboard, a link must not receive focus while it is still hidden.
+  const showLinks = () => {
     const trigger = timeline.scrollTrigger;
     if (trigger && trigger.progress < 0.27) {
       window.scrollTo({ top: trigger.start + (trigger.end - trigger.start) * 0.28 });
     }
   };
-  link.addEventListener('focus', showLink);
+  links.addEventListener('focusin', showLinks);
   return () => {
-    link.removeEventListener('focus', showLink);
+    links.removeEventListener('focusin', showLinks);
     clearLabels();
   };
 }

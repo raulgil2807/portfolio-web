@@ -15,7 +15,10 @@
     ],
     "mobileScreen": { "src": "../assets/pera/movil.webp", "alt": "Almacén de PERA ERP en el móvil, para añadir o retirar producto" },
     "tags": ["Java 21", "Spring Boot", "React + TS", "PostgreSQL 17", "Flyway", "JUnit", "Vitest"],
-    "links": [{ "label": "Ver repositorio", "href": "https://github.com/CODIGOAFRX/PERA" }]
+    "links": [
+      { "label": "Ver demo", "href": "https://www.pedrogomez.dev/proyecto/pera-erp/app" },
+      { "label": "Ver repositorio", "href": "https://github.com/CODIGOAFRX/PERA" }
+    ]
   },
   {
     "id": "hucha-del-viaje",
